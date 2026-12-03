@@ -1,0 +1,333 @@
+/*CSS design tokens*/ 
+:root {
+    /*colors*/
+    --brand: #6D8F23;
+    --cream: #FFFFF9;
+    --deep-green: #2D4D00;
+    /*fonts*/
+    --body: "Montserrat", system-ui, sans-serif;
+    --banner-text: "Angkor", Georgia, serif;
+    --radius: 10px;
+}
+
+/*applies to everything*/
+* {   
+    box-sizing: border-box;
+    margin: 0;
+
+    body {
+        font-family: var(--body);
+        background: var(--cream);
+        color: var(--deep-green);
+        line-height: 1.6;
+    }
+    img {
+        max-width: 100%;
+        display: block;
+    }
+}
+
+    .line {
+        border: none;
+        border-top: .5px solid var(--brand);
+    }
+
+    a {
+        color: inherit;
+    }
+
+    .button {
+        display: inline-block;
+        background: transparent;
+        color: var(--cream); 
+        padding: .5rem 1.1rem;
+        border-radius: 15px;
+        border: 2px solid var(--cream);
+        text-decoration: none;
+        font-weight: 700;
+
+    }
+
+    :focus-visible {
+        outline: 3px solid --deep-green;
+        outline-offset: 3px;
+    }
+
+    .skip-link {
+        position: absolute;
+        left: -999px;
+        background: var(--cream);
+        padding: .5rem 1rem;
+    }
+
+    .skip-link:focus {
+        left: 0;
+        top: 0;
+        z-index: 100;
+    }
+
+    h1 {
+        font-size: 5rem;
+        text-align: center;
+        font-weight: 400;
+    }
+
+    h1, h2 {
+        line-height: 1.15;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        font-family: var(--body);
+        font-weight: 300;
+        padding-bottom: 1rem;
+    }
+
+    h3 {
+        text-align: center;
+    }
+
+    section {
+        padding: 3rem 1.5rem;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+
+    /*nav bar*/
+.site-header {
+    background: var(--brand);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: .75rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: 2px solid var(--cream);
+    color: var(--cream);
+    border-radius: 6px;
+    padding: .4rem .7rem;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/*LANDING PAGE*/ 
+
+/*hero section*/
+.hero {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--cream);
+    background: url(images/hero.jpg) center top/cover;
+    padding: 4rem 1.5rem;
+}
+
+.hero h1 {
+    font-family: var(--banner-text);
+    text-transform: uppercase;
+    font-size: clamp(2.8rem, 9vw, 6rem);
+}
+
+/*about section*/
+.about {
+    max-width: none;
+    background: linear-gradient(var(--brand), var(--cream));
+    text-align: center;
+    color: var(--cream);
+    padding: 4rem 1.5rem;
+    min-height: 45vh;
+} 
+
+.about p {
+    max-width: 70ch;
+    margin: 0 auto
+}
+
+.reasons {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.reason {
+    text-align: center;
+    font-size: .85rem;
+}
+
+.reason img {
+    width: 150px;
+    height: 150px;
+}
+
+/*activities section and cards*/
+.carousel {
+    position: relative;
+}
+
+.cards {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 5rem;
+}
+
+.cards::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    flex: 0 0 calc((100% - 2.5rem) / 3);
+    scroll-snap-align: start;
+    background: #FFFFF9;
+    border: 1px solid var(--brand);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 20rem;
+    object-fit: cover;
+}
+
+.card div {
+    padding: 1rem;
+}
+
+
+/*ABOUT PAGE*/
+
+.page-banner {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: var(--cream);
+    padding: 4rem 1.5rem;
+    background: url(images/tanager.jpg) center top/cover;
+}
+
+.story {
+    max-width: none;
+    padding-bottom: 6rem;
+    text-align: center;
+    color: var(--cream);
+    background: linear-gradient(var(--brand), var(--cream));
+}
+
+.story p {
+    max-width: 70ch;
+    margin: 0 auto;
+}
+
+/*faq accordian*/
+
+.faq h2 {
+    text-align: center;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+}
+
+.faq-item {
+    border: 2px solid var(--brand);
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background: none;
+    border: none;
+    border-radius: var(--radius);
+    font: inherit;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--deep-green);
+    text-align: left;
+    padding: 1.5rem 1.25rem;
+    cursor: pointer;
+}
+
+.faq-question::after {
+    content: "+";
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    display: grid;
+    place-items: center;
+    border: 2px solid var(--brand);
+    border-radius: 50%;
+    color: var(--brand);
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 1.25rem 1.25rem;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-question::after {
+    content: "\2212";   /* minus sign */
+}
+
+/*GALLERY PAGE*/
+
+.gallery-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.gallery-card img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: var(--radius);
+}
