@@ -1,166 +1,118 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewpoer" content="width=device-width, initial-scale=1" />
-		<title>DMA342 Project 3</title>
-		<link rel="stylesheet" href="style.css" />
-	</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoer"  content="width=device-width, initial-scale=1">
+        <title>DMA342 Project 3</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-	<body>
-		<header class="site-header">
-			<!--navigation bar-->
-			<nav class="nav">
-				<button class="nav-toggle">Menu</button>
-				<ul class="nav-links" id="nav-links">
-					<li><a href="gallery.html">Gallery</a></li>
-					<li><a href="news.html">News</a></li>
-					<li><a href="about.html">About</a></li>
-					<li><a href="contact.html">Contact</a></li>
-					<li><a class="button" href="contact.html">Book Visit</a></li>
-				</ul>
-			</nav>
-		</header>
+    <body>
+        <header class="site-header">
+            <!--navigation bar-->
+            <nav class="nav"> 
+                <button class="nav-toggle">Menu</button> 
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a class="button" href="contact.html">Book Visit</a></li>
+                </ul>
+            </nav>
+        </header>
 
-		<main id="main">
-			<!--hero section-->
-			<div class="hero">
-				<div>
-					<h1>Tanager Beach</h1>
-					<p>Lorem ipsum dolor sit amet consectetur. Suspendisse nisl ut penatibus egestas vel.</p>
-					<a class="button" href="contact.html">Book Your Visit Today</a>
-				</div>
-			</div>
+        <main id="main">
+            <!--hero section-->
+            <div class="hero">
+                <div>
+                    <h1>Tanager Beach</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur. Suspendisse nisl ut penatibus egestas vel.</p>
+                    <a class="button" href="contact.html">Book Your Visit Today</a>
+                </div>
+            </div>
 
-			<!--about section-->
-			<section class="about" id="about">
-				<h2>About</h2>
-				<p>
-					Lorem ipsum dolor sit amet consectetur. Suspendisse nisl ut sit penatibus egestas vel. At
-					rutrum in sed eget et ac mattis. Id neque blandit tortor senectus massa adipiscing egestas
-					integer tincidunt.
-				</p>
-			</section>
+            <!--about section-->
+            <section class="about" id="about">
+                <h2>About</h2>
+                <p>Tanager Beach began as a quiet stretch of coastline where rainforest meets clear, calm water. Named for the blue-gray tanagers that nest in the trees above the shore, it has become a home for sea turtles, tropical birds, and hundreds of native plants. We're a small team of local guides and conservationists who believe the best way to protect a place is to share it. Whether you come to hike, swim, or watch wildlife, we hope you leave with a deeper love for the coast and a few good stories.</p>
+            </section>
+            
+            <!--why visit portion of about section-->
+            <section id="why-visit">
+                <h2>Why Visit Us?</h2>
+                <div class="reasons">
+                    <div class="reason">
+                        <img src="icons/seaturtle.svg">
+                        <p>Biodiversity</p>
+                    </div>
+                    <div class="reason">
+                        <img src="icons/oceanwave.svg">
+                        <p>Clear Waters</p>
+                    </div>
+                    <div class="reason">
+                        <img src="icons/rainforest.svg">
+                        <p>Hiking</p>
+                    </div>
+                </div>
+            </section>
 
-			<!--why visit portion of about section-->
-			<section id="why-visit">
-				<h2>Why Visit Us?</h2>
-				<div class="reasons">
-					<div class="reason">
-						<img src="icons/seaturtle.svg" />
-						<p>Biodiversity</p>
-					</div>
-					<div class="reason">
-						<img src="icons/oceanwave.svg" />
-						<p>Clear Waters</p>
-					</div>
-					<div class="reason">
-						<img src="icons/rainforest.svg" />
-						<p>Hiking</p>
-					</div>
-				</div>
-			</section>
+            <hr class="line">
 
-			<hr class="line" />
+            <section id="activities">
+                <h2>Things To Do</h2>
+                <div class="carousel">
+                <div class="cards">
+                    <article class="card">
+                        <img src="images/hikers1.jpg">
+                        <div>
+                            <h3>Hiking Trails</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi dui. Eget justo aliquam feugiat amet </p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="images/dining.jpg">
+                        <div>
+                            <h3>Dining</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi dui. Eget justo aliquam feugiat amet </p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="images/snorkel.jpg">
+                        <div>
+                            <h3>Snorkeling</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi dui. Eget justo aliquam feugiat amet </p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img src="images/tour.jpg">
+                        <div>
+                            <h3>Guided Tours</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi dui. Eget justo aliquam feugiat amet </p>
+                        </div>
+                    </article>
+                    <button class="arrows"></button>
+                </div>
+                </div>
+            </section>
 
-			<section id="activities">
-				<h2>Things To Do</h2>
-				<div class="arrows">
-					<button type="button" id="back" aria-label="Show previous activity">&larr;</button>
-					|
-					<button type="button" id="next" aria-label="Show next activity">&rarr;</button>
-				</div>
-				<div class="carousel">
-					<div class="cards">
-						<article class="card">
-							<img src="images/hikers1.jpg" />
-							<div>
-								<h3>Hiking Trails</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/hikers1.jpg" />
-							<div>
-								<h3>Hiking Trails</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/hikers1.jpg" />
-							<div>
-								<h3>Hiking Trails</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/hikers1.jpg" />
-							<div>
-								<h3>Hiking Trails</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/dining.jpg" />
-							<div>
-								<h3>Dining</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/snorkel.jpg" />
-							<div>
-								<h3>Snorkeling</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-						<article class="card">
-							<img src="images/tour.jpg" />
-							<div>
-								<h3>Guided Tours</h3>
-								<p>
-									Lorem ipsum dolor sit amet consectetur. Malesuada at viverra vel vitae sed morbi
-									dui. Eget justo aliquam feugiat amet
-								</p>
-							</div>
-						</article>
-					</div>
-				</div>
-			</section>
+            <section id="news">
+                <h2>News</h2>
+                <div class="news-grid">
+                    <!--divs for news-->
+                </div>
+            </section>
 
-			<section id="news">
-				<h2>News</h2>
-				<div class="news-grid">
-					<!--divs for news-->
-				</div>
-			</section>
-		</main>
+        </main>
 
-		<footer class="site-header">
-			<div class="footer-inner">
-				<a class="nav-logo" href="index.html">Tanager Beach</a>
-			</div>
-		</footer>
+        <footer class="site-header">
+            <div class="footer-inner">
+                <a class="nav-logo" href="index.html">Tanager Beach</a>
+            </div>
+        </footer>
 
-		<!--linked javascript file-->
-		<script src="main.js"></script>
-	</body>
+        <!--linked javascript file-->
+        <script src="main.js"></script>
+
+    </body>
 </html>
