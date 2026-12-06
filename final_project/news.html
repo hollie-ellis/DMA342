@@ -23,6 +23,85 @@
             </nav>
         </header>
 
+        <main>
+            <div class="news-hero">
+                <h1>News From Tanager Beach</h1>
+            </div>
+        
+            <section class="news">
+                <h2>Featured Posts</h2>
+
+                <div class="search" role="search">
+                    <label for="news-search" class="search-feature">Search Posts</label>
+                    <input type="search" id="news-search" placeholder="Search news">
+                </div>
+                <p id="news-count" class="news-count" role="status"></p>
+                
+                <div class="news-posts">
+                    <article class="post">
+                        <img src="images/waterfall.jpg" alt="waterfall">
+                        <div class="post-info">
+                            <p class="date"><time datetime="2026-11-28">November 28, 2026</time></p>
+                            <h3><button type="button" class="post-open">Waterfall Trail Reopens After Repairs</button></h3>
+                            <p>New bridges and railings are in place, and guided hikes to the falls resume this weekend.</p>
+                        </div>
+                        <div class="post-full" hidden>
+                            <p>The rainforest trail to the waterfall is open again after two months of repairs. Crews replaced three footbridges, added railings along the steepest section, and cleared fallen trees from the path.</p>
+                            <p>Guided hikes resume this weekend and run every morning at 8 a.m. Trips are limited to twelve people to protect the forest, so we recommend booking a spot ahead of time.</p>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <img src="images/babyturtle.jpg" alt="baby sea turtle on the beach">
+                        <div class="post-info">
+                            <p class="date"><time datetime="2026-11-14">November 14, 2026</time></p>
+                            <h3><button type="button" class="post-open">Sea Turtle Nesting Season Begins</button></h3>
+                            <p>Volunteers are patrolling the shore each morning to protect new nests.</p>
+                        </div>
+                        <div class="post-full" hidden>
+                            <p>Nesting season has started at Tanager Beach, and volunteers walk the shoreline at sunrise to mark and protect each new nest.</p>
+                            <p>Visitors can join a guided turtle watch at dawn. Please keep lights off, stay behind the marked ropes, and never touch the nests or hatchlings.</p>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <img src="images/tanager3.jpg" alt="blue gray tanager bird">
+                        <div class="post-info">
+                            <p class="date"><time datetime="2026-10-30">October 30, 2026</time></p>
+                            <h3><button type="button" class="post-open">Tanager Count Hits a Five-Year High</button></h3>
+                            <p>Local birders counted more than 200 blue-gray tanagers in this fall's survey.</p>
+                        </div>
+                        <div class="post-full" hidden>
+                            <p>This fall's bird survey recorded more than 200 blue-gray tanagers, the highest number since 2021. Volunteers counted birds at dawn across five stations along the coast and the lower ridge.</p>
+                            <p>Biologists credit the new native fruit trees planted near the trailhead. The next survey is in the spring, and new volunteers are welcome.</p>
+                        </div>
+                    </article>
+
+                    <article class="post">
+                        <img src="images/volunteers.jpg" alt="volunteers cleaning the beach">
+                        <div class="post-info">
+                            <p class="date"><time datetime="2026-09-29">September 29, 2026</time></p>
+                            <h3><button type="button" class="post-open">Beach Cleanup Day Draws a Record Crowd</button></h3>
+                            <p>More than 300 volunteers collected over a ton of litter in one morning.</p>
+                        </div>
+                        <div class="post-full" hidden>
+                            <p>More than 300 volunteers turned out for this year's beach cleanup, collecting over a ton of litter along the coastline in a single morning.</p>
+                            <p>Local businesses donated gloves, bags, and breakfast. The next cleanup is planned for spring, and signups open in February.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <dialog class="article-dialog" id="article-dialog" aria-labelledby="article-title">
+                <button type="button" class="article-close" aria-label="Close article">&times;</button>
+                <img class="article-img" src="" alt="">
+                <p class="article-date"></p>
+                <h2 class="article-title" id="article-title"></h2>
+                <div class="article-body"></div>
+            </dialog>
+
+        </main>
+
         <!--linked javascript file-->
         <script src="main.js"></script>
     </body>

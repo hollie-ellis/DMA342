@@ -8,7 +8,7 @@
     </head>
 
     <body>
-        x<header class="site-header">
+        <header class="site-header">
             <!--navigation bar-->
             <nav class="nav"> 
                 <button class="nav-toggle">Menu</button> 
@@ -22,6 +22,59 @@
                 </ul>
             </nav>
         </header>
+
+        <main id="main">
+            <h1>Get in Touch</h1>
+
+            <section class="forms">
+                <form id="contact-form">
+                    <div class="form" id="form">
+                        <div class="field">
+                            <label for="first-name">First Name:</label>
+                            <input type="text" id="first-name">
+                        </div>
+                        
+                        <div class="field">
+                            <label for="last-name">Last Name:</label>
+                            <input type="text" id="last-name">
+                        </div>
+                    
+                        <div class="field">
+                            <label for="email">Email*:</label>
+                            <input type="text" id="email" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message:</label>
+                            <textarea id="message"></textarea>
+                        </div>
+
+                        <div class="field-quiz">
+                            <label for="quiz">Verification Question: What's 2+2?</label>
+                            <input type="text" id="quiz" inputmode="numeric" required>
+                        </div>
+
+                        <div id="submit-button">
+                            <button type="submit" class="button-submit">Submit</button>
+                        </div>
+                        <p id="form-status" class="form-status" role="status"></p>
+                    </div>
+
+                <!--contact us info-->
+                <div class="contact-us">
+                    <div>
+                        <h2>Our Contact Info</h2>
+                        <p>Email: email0123@gmail.com</p>
+                        <p>Phone: 123-456-7890</p>
+                    </div> 
+                </div>
+                </form>
+            </section>
+            <dialog id="popup">
+                <p>Your message has been submitted! Our team will reach out to you shortly.</p>
+                <button type="button" id="close-popup">Close</button>
+            </dialog>
+        </main>
 
         <!--linked javascript file-->
         <script src="main.js"></script>
